@@ -1,0 +1,6 @@
+{
+  "name": "ASEV",
+  "description": "Agir en Solidarité pour les Enfants Vulnérables - ONG humanitaire camerounaise d'aide à l'enfance vulnérable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
